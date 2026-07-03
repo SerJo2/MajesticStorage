@@ -1,0 +1,23 @@
+#the mod name as displayed in-game
+displayName: "Majestic Storage"
+
+#the internal name of your mod
+name: "majestic-storage-mod"
+
+#your name
+author: "Onii-Chan"
+
+#the fully qualified main class of the mod
+main: "MajesticStorage.MajesticStorageMod"
+
+#the mod description as seen in the mod dialog
+description: "This mod adds a centralized item storage and distribution system to Mindustry, inspired by the Applied Energistics 2 mod from Minecraft."
+
+#the mod version
+version: 1.0
+
+#the minimum game build required to run this mod
+minGameVersion: 158
+
+#this is a java mod
+java: true
